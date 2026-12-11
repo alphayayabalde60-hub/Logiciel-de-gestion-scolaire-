@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestion scolaire</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app" hidden>
+  <aside id="lateral">
+    <div class="marque"><span class="puce">🎓</span><span id="nomEcole">Mon école</span></div>
+    <div id="anneeActive" class="annee-active"></div>
+    <nav id="menu"></nav>
+    <div class="compte">
+      <div id="qui"></div>
+      <button id="btnCompte" class="lien-clair">Mon compte</button>
+      <button id="btnQuitter" class="lien-clair">Déconnexion</button>
+    </div>
+  </aside>
+  <div class="contenu">
+    <header class="haut-mobile"><button id="burger" aria-label="Menu">☰</button><b id="titreMobile">Gestion scolaire</b></header>
+    <main id="vue"></main>
+  </div>
+</div>
+<div id="ecran"></div>
+<div id="modalRoot"></div>
+<div id="toast"></div>
+<script src="js/app.js"></script>
+<script src="js/structure.js"></script>
+<script src="js/eleves.js"></script>
+<script src="js/notes.js"></script>
+<script src="js/finance.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/demarrage.js"></script>
+</body>
+</html>

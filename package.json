@@ -1,0 +1,15 @@
+{
+  "name": "gestion-scolaire",
+  "version": "1.0.0",
+  "description": "Logiciel de gestion scolaire : élèves, classes, enseignants, emploi du temps, présences, notes et bulletins, scolarité",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js",
+    "test": "node test/api.test.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.5.0"
+  }
+}
